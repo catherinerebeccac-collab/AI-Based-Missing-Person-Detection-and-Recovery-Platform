@@ -159,5 +159,8 @@ Smart Missing Person Network has the potential to:
 - Strengthen coordination among authorities and communities.
 - Demonstrate the practical use of AI for social good.
 
+  ## PROJECT LINK
+  https://smart-missingperson-detection-ai-net.lovable.app/
+
 **Smart Missing Person Network (SMPN)**
 An AI-powered initiative focused on using technology to assist missing person investigations and improve public safety.
